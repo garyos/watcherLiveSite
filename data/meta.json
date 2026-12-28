@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-21T12:02:45.947Z",
+  "updated": "2026-12-28T13:25:02.630Z",
   "region": "GB",
   "sample": false,
   "counts": {
-    "films": 27847,
-    "series": 10622
+    "films": 27840,
+    "series": 10626
   },
   "platforms": [
     {
